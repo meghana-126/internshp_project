@@ -1,0 +1,17 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+Features\Ecommerce.feature(95,3): error : (95:3): expected: #EOF, #TableRow, #DocStringSeparator, #StepLine, #TagLine, #ExamplesLine, #ScenarioLine, #RuleLine, #Comment, #Empty, got 'Feature: Complete End-to-End E-Commerce Flow Using Playwright and ReqnRoll' [C:\Users\6137418\PlaywrightReqnRollEcommerce\PlaywrightReqnRollEcommerce.csproj]
+Features\Ecommerce.feature(97,3): error : (97:3): expected: #EOF, #TableRow, #DocStringSeparator, #StepLine, #TagLine, #ExamplesLine, #ScenarioLine, #RuleLine, #Comment, #Empty, got 'As a user of an e-commerce website' [C:\Users\6137418\PlaywrightReqnRollEcommerce\PlaywrightReqnRollEcommerce.csproj]
+Features\Ecommerce.feature(98,3): error : (98:3): expected: #EOF, #TableRow, #DocStringSeparator, #StepLine, #TagLine, #ExamplesLine, #ScenarioLine, #RuleLine, #Comment, #Empty, got 'I want to complete a full shopping journey' [C:\Users\6137418\PlaywrightReqnRollEcommerce\PlaywrightReqnRollEcommerce.csproj]
+Features\Ecommerce.feature(99,3): error : (99:3): expected: #EOF, #TableRow, #DocStringSeparator, #StepLine, #TagLine, #ExamplesLine, #ScenarioLine, #RuleLine, #Comment, #Empty, got 'So that I can verify all major e-commerce flows in one scenario' [C:\Users\6137418\PlaywrightReqnRollEcommerce\PlaywrightReqnRollEcommerce.csproj]
+
+Build FAILED.
+
+Features\Ecommerce.feature(95,3): error : (95:3): expected: #EOF, #TableRow, #DocStringSeparator, #StepLine, #TagLine, #ExamplesLine, #ScenarioLine, #RuleLine, #Comment, #Empty, got 'Feature: Complete End-to-End E-Commerce Flow Using Playwright and ReqnRoll' [C:\Users\6137418\PlaywrightReqnRollEcommerce\PlaywrightReqnRollEcommerce.csproj]
+Features\Ecommerce.feature(97,3): error : (97:3): expected: #EOF, #TableRow, #DocStringSeparator, #StepLine, #TagLine, #ExamplesLine, #ScenarioLine, #RuleLine, #Comment, #Empty, got 'As a user of an e-commerce website' [C:\Users\6137418\PlaywrightReqnRollEcommerce\PlaywrightReqnRollEcommerce.csproj]
+Features\Ecommerce.feature(98,3): error : (98:3): expected: #EOF, #TableRow, #DocStringSeparator, #StepLine, #TagLine, #ExamplesLine, #ScenarioLine, #RuleLine, #Comment, #Empty, got 'I want to complete a full shopping journey' [C:\Users\6137418\PlaywrightReqnRollEcommerce\PlaywrightReqnRollEcommerce.csproj]
+Features\Ecommerce.feature(99,3): error : (99:3): expected: #EOF, #TableRow, #DocStringSeparator, #StepLine, #TagLine, #ExamplesLine, #ScenarioLine, #RuleLine, #Comment, #Empty, got 'So that I can verify all major e-commerce flows in one scenario' [C:\Users\6137418\PlaywrightReqnRollEcommerce\PlaywrightReqnRollEcommerce.csproj]
+    0 Warning(s)
+    4 Error(s)
+
+Time Elapsed 00:00:01.87

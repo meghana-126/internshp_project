@@ -1,0 +1,391 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="dbdb168b-0640-4c0f-883e-b569bb541dee" name="6137418@TR-DZ0HGY3 2026-04-28 15:59:13" runUser="EAD\6137418" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-04-28T15:59:13.8126540+05:30" queuing="2026-04-28T15:59:13.8126545+05:30" start="2026-04-28T15:59:03.9713436+05:30" finish="2026-04-28T15:59:52.4591840+05:30" />
+  <TestSettings name="default" id="df30c3c7-a3cd-4a22-be21-584b9a6703f3">
+    <Deployment runDeploymentRoot="6137418_TR-DZ0HGY3_2026-04-28_15_59_13" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="4d1fc829-09ee-4d81-a35b-a5bf703ab367" testId="6e28c755-f33d-1c23-bde4-765f504a6e6e" testName="VerifyCheckoutFormValidationForEmptyDetails" computerName="TR-DZ0HGY3" duration="00:00:04.1024130" startTime="2026-04-28T15:59:13.6917069+05:30" endTime="2026-04-28T15:59:17.7941208+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4d1fc829-09ee-4d81-a35b-a5bf703ab367">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.9s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user opens the cart page&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserOpensTheCartPage() (0.1s)&#xD;
+And the user proceeds to checkout&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserProceedsToCheckout() (0.1s)&#xD;
+And the user clicks continue without entering checkout information&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserClicksContinueWithoutEnteringCheckoutInformation() (0.1s)&#xD;
+Then the checkout error message should be displayed&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheCheckoutErrorMessageShouldBeDisplayed() (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="062b2255-8767-4ccd-a9b8-bf74d10cb54d" testId="34c0a40d-6c02-5d79-4d67-07e53b946b96" testName="VerifyUserCanLogoutSuccessfully" computerName="TR-DZ0HGY3" duration="00:00:04.4403460" startTime="2026-04-28T15:59:41.1791775+05:30" endTime="2026-04-28T15:59:45.6195226+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="062b2255-8767-4ccd-a9b8-bf74d10cb54d">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.8s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user logs out&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsOut() (1.1s)&#xD;
+Then the user should be redirected to the login page&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheUserShouldBeRedirectedToTheLoginPage() (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="7a1b6d30-2901-47ef-ad81-4ffdaf2f4916" testId="fa947cc6-d54b-c80d-4135-74d408ddc8b2" testName="VerifyProductsAreDisplayedAfterLogin" computerName="TR-DZ0HGY3" duration="00:00:03.0983120" startTime="2026-04-28T15:59:27.5555460+05:30" endTime="2026-04-28T15:59:30.6538580+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7a1b6d30-2901-47ef-ad81-4ffdaf2f4916">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.7s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+Then the products list should be visible&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheProductsListShouldBeVisible() (0.0s)&#xD;
+And the product count should be greater than 0&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheProductCountShouldBeGreaterThanZero() (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="de2c06ee-de47-4746-a06e-9ab4d007b3a7" testId="ee5ba94f-d23a-7ed9-75b5-fe120ee121a9" testName="VerifyLoginFailsWithInvalidCredentials" computerName="TR-DZ0HGY3" duration="00:00:03.1389680" startTime="2026-04-28T15:59:24.4165562+05:30" endTime="2026-04-28T15:59:27.5555240+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="de2c06ee-de47-4746-a06e-9ab4d007b3a7">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.8s)&#xD;
+When the user logs in with username "invalid_user" and password "wrong_password"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("invalid_user", "wrong_password") (0.2s)&#xD;
+Then the login error message should be displayed&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheLoginErrorMessageShouldBeDisplayed() (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="58ebaae0-e48e-424a-86db-1bf25790bc3b" testId="77b899d2-6a09-51bd-42ab-a27bacb5e192" testName="VerifyLoginFailsWithEmptyUsernameAndPassword" computerName="TR-DZ0HGY3" duration="00:00:03.0692330" startTime="2026-04-28T15:59:21.3473000+05:30" endTime="2026-04-28T15:59:24.4165325+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="58ebaae0-e48e-424a-86db-1bf25790bc3b">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.8s)&#xD;
+When the user clicks on the login button without entering credentials&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserClicksOnTheLoginButtonWithoutEnteringCredentials() (0.2s)&#xD;
+Then the login error message should be displayed&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheLoginErrorMessageShouldBeDisplayed() (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e7a6bdd3-84a4-4898-aa63-319e74d488cc" testId="0ffb3cbb-5218-2c10-1f94-65a5ed3906ac" testName="VerifyUserCanCompleteCheckoutSuccessfully" computerName="TR-DZ0HGY3" duration="00:00:04.0146689" startTime="2026-04-28T15:59:37.1644782+05:30" endTime="2026-04-28T15:59:41.1791468+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e7a6bdd3-84a4-4898-aa63-319e74d488cc">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.9s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user opens the cart page&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserOpensTheCartPage() (0.1s)&#xD;
+And the user proceeds to checkout&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserProceedsToCheckout() (0.1s)&#xD;
+And the user enters checkout information with first name "John", last name "Doe", and postal code "12345"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserEntersCheckoutInformationWithFirstNameLastNameAndPostalCode("John", "Doe", "12345") (0.1s)&#xD;
+And the user continues to checkout overview&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserContinuesToCheckoutOverview() (0.1s)&#xD;
+And the user finishes the order&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserFinishesTheOrder() (0.1s)&#xD;
+Then the order confirmation message should be "Thank you for your order!"&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheOrderConfirmationMessageShouldBe("Thank you for you...") (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="27bcca47-603c-4193-a63b-7abd689f29d9" testId="fc676b70-f4a7-349b-2239-30ad7688867c" testName="VerifyUserCanRemoveAProductFromCart" computerName="TR-DZ0HGY3" duration="00:00:03.3893040" startTime="2026-04-28T15:59:45.6195456+05:30" endTime="2026-04-28T15:59:49.0088489+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="27bcca47-603c-4193-a63b-7abd689f29d9">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.7s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.2s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user removes product "Sauce Labs Backpack" from the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserRemovesProductFromTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+Then the cart badge should not be visible&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheCartBadgeShouldNotBeVisible() (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="589070e5-6406-42ce-b17e-babde32f93d8" testId="9b4e796c-8ce6-ba0d-a462-5910b2b7dab3" testName="VerifyCheckoutOverviewDisplaysSelectedProduct" computerName="TR-DZ0HGY3" duration="00:00:03.5531070" startTime="2026-04-28T15:59:17.7941624+05:30" endTime="2026-04-28T15:59:21.3472688+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="589070e5-6406-42ce-b17e-babde32f93d8">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.6s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.2s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user opens the cart page&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserOpensTheCartPage() (0.1s)&#xD;
+And the user proceeds to checkout&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserProceedsToCheckout() (0.1s)&#xD;
+And the user enters checkout information with first name "John", last name "Doe", and postal code "12345"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserEntersCheckoutInformationWithFirstNameLastNameAndPostalCode("John", "Doe", "12345") (0.1s)&#xD;
+And the user continues to checkout overview&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserContinuesToCheckoutOverview() (0.1s)&#xD;
+Then product "Sauce Labs Backpack" should be visible in the checkout overview&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenProductShouldBeVisibleInTheCheckoutOverview("Sauce Labs Backpack") (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="51c50f73-d7e0-47be-97aa-b6bf264a3650" testId="4020064b-67d6-0b31-d0d0-0ac27eddcbfd" testName="VerifyAddedProductIsDisplayedInCartPage" computerName="TR-DZ0HGY3" duration="00:00:07.2766420" startTime="2026-04-28T15:59:06.4065075+05:30" endTime="2026-04-28T15:59:13.6823621+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="51c50f73-d7e0-47be-97aa-b6bf264a3650">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.7s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.2s)&#xD;
+And the user opens the cart page&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserOpensTheCartPage() (0.1s)&#xD;
+Then product "Sauce Labs Backpack" should be visible in the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenProductShouldBeVisibleInTheCart("Sauce Labs Backpack") (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0617dc27-7d93-4d37-95ca-4e05c9588a95" testId="fd898277-ebc1-3668-e963-1f77e89fe789" testName="VerifyUserCanAddMultipleProductsToCart" computerName="TR-DZ0HGY3" duration="00:00:03.4825430" startTime="2026-04-28T15:59:33.6819127+05:30" endTime="2026-04-28T15:59:37.1644549+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0617dc27-7d93-4d37-95ca-4e05c9588a95">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.8s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user adds product "Sauce Labs Bike Light" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Bike L...") (0.1s)&#xD;
+Then the cart badge should show "2"&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheCartBadgeShouldShow("2") (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="bf35d675-4b2d-45b9-9a81-261a911b4258" testId="7dad8ecf-533d-3dc3-258c-48512388e4dd" testName="VerifyUserCanAddASingleProductToCart" computerName="TR-DZ0HGY3" duration="00:00:03.0279980" startTime="2026-04-28T15:59:30.6538789+05:30" endTime="2026-04-28T15:59:33.6818761+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bf35d675-4b2d-45b9-9a81-261a911b4258">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.6s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.2s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+Then the cart badge should show "1"&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheCartBadgeShouldShow("1") (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="43930fc8-fca5-48f1-93b3-68633a6a13d1" testId="3a848b0d-0614-3380-657b-0b94652bf983" testName="VerifyValidUserCanLoginSuccessfully" computerName="TR-DZ0HGY3" duration="00:00:03.1598570" startTime="2026-04-28T15:59:49.0088970+05:30" endTime="2026-04-28T15:59:52.1687525+05:30" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="43930fc8-fca5-48f1-93b3-68633a6a13d1">
+      <Output>
+        <StdOut>Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.9s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.2s)&#xD;
+Then the user should be redirected to the products page&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheUserShouldBeRedirectedToTheProductsPage() (0.0s)&#xD;
+And the products page title should be "Products"&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheProductsPageTitleShouldBe("Products") (0.0s)</StdOut>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="VerifyLoginFailsWithEmptyUsernameAndPassword" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="77b899d2-6a09-51bd-42ab-a27bacb5e192">
+      <Execution id="58ebaae0-e48e-424a-86db-1bf25790bc3b" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyLoginFailsWithEmptyUsernameAndPassword" />
+    </UnitTest>
+    <UnitTest name="VerifyUserCanAddMultipleProductsToCart" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="fd898277-ebc1-3668-e963-1f77e89fe789">
+      <Execution id="0617dc27-7d93-4d37-95ca-4e05c9588a95" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyUserCanAddMultipleProductsToCart" />
+    </UnitTest>
+    <UnitTest name="VerifyUserCanLogoutSuccessfully" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="34c0a40d-6c02-5d79-4d67-07e53b946b96">
+      <Execution id="062b2255-8767-4ccd-a9b8-bf74d10cb54d" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyUserCanLogoutSuccessfully" />
+    </UnitTest>
+    <UnitTest name="VerifyUserCanAddASingleProductToCart" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="7dad8ecf-533d-3dc3-258c-48512388e4dd">
+      <Execution id="bf35d675-4b2d-45b9-9a81-261a911b4258" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyUserCanAddASingleProductToCart" />
+    </UnitTest>
+    <UnitTest name="VerifyCheckoutOverviewDisplaysSelectedProduct" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="9b4e796c-8ce6-ba0d-a462-5910b2b7dab3">
+      <Execution id="589070e5-6406-42ce-b17e-babde32f93d8" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyCheckoutOverviewDisplaysSelectedProduct" />
+    </UnitTest>
+    <UnitTest name="VerifyUserCanRemoveAProductFromCart" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="fc676b70-f4a7-349b-2239-30ad7688867c">
+      <Execution id="27bcca47-603c-4193-a63b-7abd689f29d9" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyUserCanRemoveAProductFromCart" />
+    </UnitTest>
+    <UnitTest name="VerifyAddedProductIsDisplayedInCartPage" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="4020064b-67d6-0b31-d0d0-0ac27eddcbfd">
+      <Execution id="51c50f73-d7e0-47be-97aa-b6bf264a3650" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyAddedProductIsDisplayedInCartPage" />
+    </UnitTest>
+    <UnitTest name="VerifyValidUserCanLoginSuccessfully" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="3a848b0d-0614-3380-657b-0b94652bf983">
+      <Execution id="43930fc8-fca5-48f1-93b3-68633a6a13d1" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyValidUserCanLoginSuccessfully" />
+    </UnitTest>
+    <UnitTest name="VerifyProductsAreDisplayedAfterLogin" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="fa947cc6-d54b-c80d-4135-74d408ddc8b2">
+      <Execution id="7a1b6d30-2901-47ef-ad81-4ffdaf2f4916" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyProductsAreDisplayedAfterLogin" />
+    </UnitTest>
+    <UnitTest name="VerifyUserCanCompleteCheckoutSuccessfully" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="0ffb3cbb-5218-2c10-1f94-65a5ed3906ac">
+      <Execution id="e7a6bdd3-84a4-4898-aa63-319e74d488cc" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyUserCanCompleteCheckoutSuccessfully" />
+    </UnitTest>
+    <UnitTest name="VerifyLoginFailsWithInvalidCredentials" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="ee5ba94f-d23a-7ed9-75b5-fe120ee121a9">
+      <Execution id="de2c06ee-de47-4746-a06e-9ab4d007b3a7" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyLoginFailsWithInvalidCredentials" />
+    </UnitTest>
+    <UnitTest name="VerifyCheckoutFormValidationForEmptyDetails" storage="c:\users\6137418\playwrightreqnrollecommerce\bin\debug\net8.0\playwrightreqnrollecommerce.dll" id="6e28c755-f33d-1c23-bde4-765f504a6e6e">
+      <Execution id="4d1fc829-09ee-4d81-a35b-a5bf703ab367" />
+      <TestMethod codeBase="C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll" adapterTypeName="executor://nunit3testexecutor/" className="PlaywrightReqnRollEcommerce.Features.AutomatedEnd_To_EndTestingOfAnE_CommerceWebsiteUsingPlaywrightAndReqnRollFeature" name="VerifyCheckoutFormValidationForEmptyDetails" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="6e28c755-f33d-1c23-bde4-765f504a6e6e" executionId="4d1fc829-09ee-4d81-a35b-a5bf703ab367" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="34c0a40d-6c02-5d79-4d67-07e53b946b96" executionId="062b2255-8767-4ccd-a9b8-bf74d10cb54d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa947cc6-d54b-c80d-4135-74d408ddc8b2" executionId="7a1b6d30-2901-47ef-ad81-4ffdaf2f4916" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ee5ba94f-d23a-7ed9-75b5-fe120ee121a9" executionId="de2c06ee-de47-4746-a06e-9ab4d007b3a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="77b899d2-6a09-51bd-42ab-a27bacb5e192" executionId="58ebaae0-e48e-424a-86db-1bf25790bc3b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0ffb3cbb-5218-2c10-1f94-65a5ed3906ac" executionId="e7a6bdd3-84a4-4898-aa63-319e74d488cc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fc676b70-f4a7-349b-2239-30ad7688867c" executionId="27bcca47-603c-4193-a63b-7abd689f29d9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9b4e796c-8ce6-ba0d-a462-5910b2b7dab3" executionId="589070e5-6406-42ce-b17e-babde32f93d8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4020064b-67d6-0b31-d0d0-0ac27eddcbfd" executionId="51c50f73-d7e0-47be-97aa-b6bf264a3650" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fd898277-ebc1-3668-e963-1f77e89fe789" executionId="0617dc27-7d93-4d37-95ca-4e05c9588a95" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7dad8ecf-533d-3dc3-258c-48512388e4dd" executionId="bf35d675-4b2d-45b9-9a81-261a911b4258" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3a848b0d-0614-3380-657b-0b94652bf983" executionId="43930fc8-fca5-48f1-93b3-68633a6a13d1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="12" executed="12" passed="12" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>NUnit Adapter 4.6.0.0: Test execution started&#xD;
+Running all tests in C:\Users\6137418\PlaywrightReqnRollEcommerce\bin\Debug\net8.0\PlaywrightReqnRollEcommerce.dll&#xD;
+   NUnit3TestExecutor discovered 12 of 12 NUnit test cases using Current Discovery mode, Non-Explicit run&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.7s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.2s)&#xD;
+And the user opens the cart page&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserOpensTheCartPage() (0.1s)&#xD;
+Then product "Sauce Labs Backpack" should be visible in the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenProductShouldBeVisibleInTheCart("Sauce Labs Backpack") (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.9s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user opens the cart page&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserOpensTheCartPage() (0.1s)&#xD;
+And the user proceeds to checkout&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserProceedsToCheckout() (0.1s)&#xD;
+And the user clicks continue without entering checkout information&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserClicksContinueWithoutEnteringCheckoutInformation() (0.1s)&#xD;
+Then the checkout error message should be displayed&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheCheckoutErrorMessageShouldBeDisplayed() (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.6s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.2s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user opens the cart page&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserOpensTheCartPage() (0.1s)&#xD;
+And the user proceeds to checkout&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserProceedsToCheckout() (0.1s)&#xD;
+And the user enters checkout information with first name "John", last name "Doe", and postal code "12345"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserEntersCheckoutInformationWithFirstNameLastNameAndPostalCode("John", "Doe", "12345") (0.1s)&#xD;
+And the user continues to checkout overview&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserContinuesToCheckoutOverview() (0.1s)&#xD;
+Then product "Sauce Labs Backpack" should be visible in the checkout overview&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenProductShouldBeVisibleInTheCheckoutOverview("Sauce Labs Backpack") (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.8s)&#xD;
+When the user clicks on the login button without entering credentials&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserClicksOnTheLoginButtonWithoutEnteringCredentials() (0.2s)&#xD;
+Then the login error message should be displayed&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheLoginErrorMessageShouldBeDisplayed() (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.8s)&#xD;
+When the user logs in with username "invalid_user" and password "wrong_password"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("invalid_user", "wrong_password") (0.2s)&#xD;
+Then the login error message should be displayed&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheLoginErrorMessageShouldBeDisplayed() (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.7s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+Then the products list should be visible&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheProductsListShouldBeVisible() (0.0s)&#xD;
+And the product count should be greater than 0&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheProductCountShouldBeGreaterThanZero() (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.6s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.2s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+Then the cart badge should show "1"&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheCartBadgeShouldShow("1") (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.8s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user adds product "Sauce Labs Bike Light" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Bike L...") (0.1s)&#xD;
+Then the cart badge should show "2"&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheCartBadgeShouldShow("2") (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.9s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user opens the cart page&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserOpensTheCartPage() (0.1s)&#xD;
+And the user proceeds to checkout&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserProceedsToCheckout() (0.1s)&#xD;
+And the user enters checkout information with first name "John", last name "Doe", and postal code "12345"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserEntersCheckoutInformationWithFirstNameLastNameAndPostalCode("John", "Doe", "12345") (0.1s)&#xD;
+And the user continues to checkout overview&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserContinuesToCheckoutOverview() (0.1s)&#xD;
+And the user finishes the order&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserFinishesTheOrder() (0.1s)&#xD;
+Then the order confirmation message should be "Thank you for your order!"&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheOrderConfirmationMessageShouldBe("Thank you for you...") (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.8s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.3s)&#xD;
+And the user logs out&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsOut() (1.1s)&#xD;
+Then the user should be redirected to the login page&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheUserShouldBeRedirectedToTheLoginPage() (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.7s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.2s)&#xD;
+And the user adds product "Sauce Labs Backpack" to the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserAddsProductToTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+And the user removes product "Sauce Labs Backpack" from the cart&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserRemovesProductFromTheCart("Sauce Labs Backpack") (0.1s)&#xD;
+Then the cart badge should not be visible&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheCartBadgeShouldNotBeVisible() (0.0s)&#xD;
+&#xD;
+Given the user opens the SauceDemo website&#xD;
+-&gt; done: EcommerceStepDefinitions.GivenTheUserOpensTheSauceDemoWebsite() (0.9s)&#xD;
+When the user logs in with username "standard_user" and password "secret_sauce"&#xD;
+-&gt; done: EcommerceStepDefinitions.WhenTheUserLogsInWithUsernameAndPassword("standard_user", "secret_sauce") (0.2s)&#xD;
+Then the user should be redirected to the products page&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheUserShouldBeRedirectedToTheProductsPage() (0.0s)&#xD;
+And the products page title should be "Products"&#xD;
+-&gt; done: EcommerceStepDefinitions.ThenTheProductsPageTitleShouldBe("Products") (0.0s)&#xD;
+&#xD;
+NUnit Adapter 4.6.0.0: Test execution complete&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
